@@ -1,0 +1,33 @@
+body {
+    background-color: var(--desert-sand-4);
+    color: var(--raw-umber);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.profil-container {
+    max-width: 600px;
+    margin: 60px auto 60px;
+    padding: 40px 20px;
+    background-color: #ffffff;
+    border-radius: 16px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+.profil-kartica {
+    background-color: var(--desert-sand-2);
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 2px 10px rgba(65, 90, 119, 0.2);
+}
+
+.profil-kartica p {
+    font-size: 1.1rem;
+    margin-bottom: 12px;
+    color: var(--raw-umber);
+}
+
+h1, h2, h3, h4 {
+    font-family: 'Playfair Display', serif;
+    color: var(--raw-umber);
+    font-weight: bold;
+}

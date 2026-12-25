@@ -1,0 +1,92 @@
+:root {
+    --buff: #cba48bff;
+    --desert-sand: #d4af96ff;
+    --desert-sand-2: #dcb9a1ff;
+    --desert-sand-3: #e4c3afff;
+    --desert-sand-4: #ebcfbcff;
+    --raw-umber: #846552ff;
+    --chamoisee: #8f705bff;
+    --beaver: #997a66ff;
+    --beaver-2: #a48470ff;
+    --beaver-3: #ae8f7aff;
+}
+
+body {
+    background-color: var(--desert-sand-4);
+    font-family: 'Segoe UI', sans-serif;
+    color: var(--raw-umber);
+    margin: 0;
+    padding: 0;
+}
+
+/* Dugmad */
+.btn {
+    font-weight: bold;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 6px;
+    transition: background-color 0.3s ease;
+}
+
+.btn-yinmn-blue {
+    background-color: var(--buff);
+    color: white;
+}
+
+.btn-yinmn-blue:hover {
+    background-color: var(--desert-sand);
+    color: black;
+}
+
+/*Navbar*/
+.nav-link {
+    color: white;
+    margin-left: 20px;
+    font-weight: 500;
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+.nav-link:hover {
+    color: var(--buff);
+    background-color: var(--beaver-3);
+    border-radius: 5px;
+    padding: 5px 10px;
+}
+
+.nav-link.active {
+    background-color: var(--desert-sand-2);
+    color: black;
+    border-radius: 5px;
+    padding: 5px 10px;
+}
+
+.kontakt-naslov {
+    font-family: 'Playfair Display', serif;
+    color: var(--raw-umber);
+}
+
+.kontakt-opis {
+    color: var(--chamoisee);
+    font-size: 1.2rem;
+}
+
+.kontakt-label {
+    color: var(--raw-umber);
+    font-weight: 600;
+}
+
+.kontakt-info-box {
+    background-color: var(--beaver-2);
+    border-radius: 10px;
+    padding: 30px 15px;
+}
+
+.kontakt-mreze a {
+    color: white;
+    transition: color 0.3s ease;
+}
+
+.kontakt-mreze a:hover {
+    color: var(--buff);
+}
